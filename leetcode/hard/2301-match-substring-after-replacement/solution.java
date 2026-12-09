@@ -2,7 +2,8 @@ class Solution {
     public boolean matchReplacement(String s, String sub, char[][] mappings) {
         int m = s.length();
         int n = sub.length();
-
+    
+    
         Map<Character, Set<Character>> mp = new HashMap<>(); //You can also use boolean[][] mp = new boolean[128][128]; where mp[from][to] =  true means mapping exists
         for (char[] mapping : mappings) {
             char from = mapping[0];
