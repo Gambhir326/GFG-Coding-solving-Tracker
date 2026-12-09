@@ -61,16 +61,17 @@ Now sub = "l33tb" is a substring of s, so we return true.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 323 ms (beats 26.19%)  
-**Memory:** 46.4 MB (beats 69.05%)  
-**Submitted:** 2026-12-09T07:31:40.880Z  
+**Runtime:** 332 ms (beats 26.19%)  
+**Memory:** 46 MB (beats 95.24%)  
+**Submitted:** 2026-12-09T07:33:30.025Z  
 
 ```java
 class Solution {
     public boolean matchReplacement(String s, String sub, char[][] mappings) {
         int m = s.length();
         int n = sub.length();
-
+    
+    
         Map<Character, Set<Character>> mp = new HashMap<>(); //You can also use boolean[][] mp = new boolean[128][128]; where mp[from][to] =  true means mapping exists
         for (char[] mapping : mappings) {
             char from = mapping[0];
